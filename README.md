@@ -36,4 +36,4 @@ The calculator performs basic arithmetic operations with a clean and modern desi
 ---
 
 ## 🗂 Repository
-🔗 *GitHub Repo:* [https://github.com/yourusername/calculator](https://github.com/yourusername/calculator) 
+🔗 *GitHub Repo:* (https://github.com/nitusharma01/CODSOFT_CALCULATOR) 
