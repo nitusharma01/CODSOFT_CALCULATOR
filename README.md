@@ -16,8 +16,7 @@ The calculator performs basic arithmetic operations with a clean and modern desi
 ---
 
 ## 🚀 Live Demo
-🔗 **[View Project Live](https://yourusername.github.io/calculator/)**  
-(Replace the above link with your own GitHub Pages link)
+🔗 **[View Project Live](https://nitusharma01.github.io/CODSOFT_CALCULATOR/)**  
 
 ---
 
